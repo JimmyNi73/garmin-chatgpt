@@ -4,7 +4,7 @@ run-name: Garmin to MotherDock Prod
 on:
   workflow_dispatch:
   schedule:
-    # Every two hours at minute 23, Europe/Stockholm.
+    # Every two hours at minute 24, Europe/Stockholm.
     - cron: "24 */2 * * *"
       timezone: "Europe/Stockholm"
   issues:
