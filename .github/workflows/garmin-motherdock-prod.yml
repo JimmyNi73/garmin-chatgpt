@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   schedule:
     # Every two hours at minute 23, Europe/Stockholm.
-    - cron: "23 */2 * * *"
+    - cron: "24 */2 * * *"
       timezone: "Europe/Stockholm"
   issues:
     types: [opened]
