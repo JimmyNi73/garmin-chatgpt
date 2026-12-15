@@ -1,8 +1,6 @@
-"""Full-history Garmin -> MotherDuck ingestion.
+"""Garmin Personal API ingestion into MotherDuck.
 
-Uses the same Garmin Personal API client and detail validation as garmin_export.py.
-No Dropbox reads/writes, month-partitioned database storage, or destructive
-database operations. Gear and weight metadata are fetched directly from Garmin.
+Gear and weight metadata are fetched directly from Garmin.
 """
 from __future__ import annotations
 
