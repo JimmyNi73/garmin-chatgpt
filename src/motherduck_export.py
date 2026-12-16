@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from garmin_export import (
+from garmin_client import (
     GarminCLI, activity_records, device_registry,
     fetch_activities, fetch_month_health, fetch_gear_data, enrich_gear_records, optional,
 )
