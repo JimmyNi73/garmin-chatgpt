@@ -440,6 +440,18 @@ def optional_daily(cli: GarminCLI, unavailable: list[dict[str, str]],
                 return True, None
             raise
 
+
+
+def month_bounds(month: str) -> tuple[str, str]:
+    """Return inclusive ISO calendar-month boundaries."""
+    first = date.fromisoformat(month + "-01")
+    if first.month == 12:
+        next_month = date(first.year + 1, 1, 1)
+    else:
+        next_month = date(first.year, first.month + 1, 1)
+    return first.isoformat(), (next_month - timedelta(days=1)).isoformat()
+
+
 def fetch_month_health(cli: GarminCLI, month: str,
                       today: date | None = None,
                       full_month: bool = False) -> dict[str, Any]:
